@@ -1,0 +1,4 @@
+# Optional: install this only if you want smartphone detection.
+# PyTorch/Ultralytics can be large; the base application works without it.
+-r requirements.txt
+ultralytics
